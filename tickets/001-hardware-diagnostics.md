@@ -2,11 +2,11 @@
 
 ## Ticket Information
 
-- Category: Hardware and Driver Troubleshooting
-- Priority: Low
-- Status: Resolved
-- Environment: Windows 11 Home
-- Device: HP Pavilion Laptop 15t-eg200
+- **Category:** Hardware and Driver Troubleshooting
+- **Priority:** Low
+- **Status:** Resolved
+- **Environment:** Windows 11 Home
+- **Device:** HP Pavilion Laptop 15t-eg200
 
 ## Objective
 
@@ -23,7 +23,7 @@ Perform a hardware and driver health assessment to identify device failures, mis
 ## Hardware Inventory
 
 | Component | Hardware |
-- - - - - - - - - - - - - - - - - - 
+|---|---|
 | Processor | Intel Core i7-1255U |
 | Storage | SK hynix BC711 NVMe SSD |
 | Graphics | Intel Iris Xe Graphics |
@@ -41,7 +41,7 @@ Perform a hardware and driver health assessment to identify device failures, mis
 
 ## Resolution
 
-Device Manager inspection confirmed normal reported device status and no visible driver errors. No action needed.
+No corrective action was required. Device Manager inspection confirmed normal reported device status and no visible driver errors.
 
 ## Tools Used
 
@@ -63,6 +63,5 @@ Device Manager inspection confirmed normal reported device status and no visible
 - SSD device status and driver information screenshot
 
 ## Final Status
-No hardware or driver faults discovered during inspection. Clean.
 
-**Resolved — No hardware or driver faults identified during inspection.**
+**No hardware or driver faults discovered during inspection. Clean.**
